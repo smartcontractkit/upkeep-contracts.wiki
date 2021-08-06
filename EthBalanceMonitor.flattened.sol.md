@@ -1,4 +1,6 @@
 ```solidity
+// Generated from commit 9556e4a72c293b717a7e0a60e4c525beb6039d39
+
 // Sources flattened with hardhat v2.4.1 https://hardhat.org
 
 // File contracts/interfaces/KeeperCompatibleInterface.sol
